@@ -1,6 +1,12 @@
 <header>
   <div class="logo">
-    <a href="{{ site.github.url }}/">{{ site.title }}</a>
+    <a href="{{ site.github.url }}/" aria-label="{{ site.title }} - Home">
+      <span class="logo-mark" aria-hidden="true">AA</span>
+      <span class="logo-copy">
+        <span class="logo-name">{{ site.title }}</span>
+        <span class="logo-subtitle">Game Designer</span>
+      </span>
+    </a>
   </div>
   <nav>
     {% for item in site.data.settings.menu %}

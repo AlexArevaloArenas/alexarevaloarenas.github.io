@@ -1,21 +1,49 @@
 header
 
-
   vertical-align: baseline
   height: 90px
-  //justify-content: center
   align-items: baseline
   .logo
     float: left
     margin: 30px
     font:
-      size: 35px
       weight: 700
     a
-      display: inline-block
+      display: flex
+      align-items: center
+      gap: 12px
       color: $headlineColor
       &:hover
         color: $accent-color
+    .logo-mark
+      display: flex
+      align-items: center
+      justify-content: center
+      width: 42px
+      height: 42px
+      border-radius: 10px
+      background: $accent-color
+      color: white
+      font:
+        size: 16px
+        weight: 700
+      letter-spacing: -1px
+    .logo-copy
+      display: flex
+      flex-direction: column
+      line-height: 1.1
+    .logo-name
+      font:
+        size: 28px
+        weight: 700
+    .logo-subtitle
+      margin-top: 4px
+      color: $accent-color
+      font:
+        size: 13px
+        weight: 600
+      letter-spacing: 1px
+      text-transform: uppercase
   nav
     float: right
     margin: 30px 0px 0 0
@@ -33,7 +61,18 @@ header
 @media (max-width: 768px)
   header
     .logo
-      margin: 10px 30px 0px 0px
+      margin: 10px 20px 0px 0px
+      .logo-mark
+        width: 36px
+        height: 36px
+        font:
+          size: 14px
+      .logo-name
+        font:
+          size: 22px
+      .logo-subtitle
+        font:
+          size: 11px
     nav
       margin: 0px
       margin-top: 18px
