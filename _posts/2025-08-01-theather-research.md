@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Theather and research!"
+category: article
 ---
 
 #### Performace in multiple realities. Heir of performative resources in Pathologic 2

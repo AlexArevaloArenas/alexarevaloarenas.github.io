@@ -50,6 +50,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
   display: flex
   flex-wrap: wrap
   gap: 6px
+  margin-top: 12px
 
   .pill
     font-size: 0.7rem
@@ -65,18 +66,12 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
         background-color: $color
 
 .project-container
-  align-items: center
-
   display: flex
-  //flex-direction: column
+  align-items: stretch
   flex-wrap: wrap
-  gap: 60px
-  align-content: center
-  justify-content: center
+  gap: 28px
+  justify-content: flex-start
   list-style: none
-  overflow: hidden
-
-  //background-color: DodgerBlue
   margin: 0px auto 0px
   padding: 0
   width: 100%
@@ -84,51 +79,99 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
 
   +clearfix
 
-  .project-unit
-    box-shadow: 0 3px 6px rgba(0,0,0,0.16), 0 3px 6px rgba(0,0,0,0.23)
-    cursor: pointer
+  .project-card
     display: flex
+    flex: 1 1 340px
     flex-direction: column
-    //align-content: left
-    width: 400px
-    height: 200px
-    //max-height: 200px
-    max-width: 100%
-
-
-    margin: 0px auto 0px
+    min-width: 280px
+    max-width: calc(33.333% - 19px)
+    border: 1px solid rgba(255, 255, 255, 0.1)
+    border-radius: 16px
+    background: rgba(255, 255, 255, 0.04)
     position: relative
     overflow: hidden
-    background:
-      position: center center
-      repeat: no-repeat
-      size: cover
-    .project-overlay
-      +position(absolute, 100% 0px null 0px)
-      height: 100%
-      background: fade-out(#333, 0.5)
-      text-align: center
-      //+transition
-      +display(flex)
-      +align-items(center)
-      +justify-content(space-around)
-      strong
-        display: block
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16)
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease
+
+    .project-unit
+      width: 100%
+      height: auto
+      aspect-ratio: 16 / 10
+      max-width: none
+      margin: 0
+      position: relative
+      overflow: hidden
+      background:
+        position: center center
+        repeat: no-repeat
+        size: cover
+
+      &::after
+        content: ""
+        position: absolute
+        inset: 0
+        background: linear-gradient(180deg, transparent 55%, rgba(17, 18, 26, 0.7))
+
+      .project-overlay
+        +position(absolute, null 0px 0px 0px)
+        z-index: 1
+        height: auto
         padding: 20px
-        color: white
-        line-height: 1.2
-        font:
-          size: 24px
-          weight: 300
-    &:hover .project-overlay
-      +position(absolute, 0px 0px null 0px)
+        background: transparent
+        text-align: left
+        opacity: 0
+        transform: translateY(8px)
+        transition: opacity 0.2s ease, transform 0.2s ease
+
+        strong
+          display: block
+          color: white
+          line-height: 1.2
+          font:
+            size: 20px
+            weight: 700
+
+    .project-info
+      flex: 1
+      padding: 18px 20px 20px
+
+      .project-role
+        margin-bottom: 8px
+        color: $accent
+        font-size: 11px
+        letter-spacing: 1.2px
+        line-height: 1.3
+
+        &::after
+          display: none
+
+      .project-name
+        font-size: 20px
+        line-height: 1.25
+
+    &:hover
+      border-color: rgba(129, 116, 232, 0.65)
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28)
+      transform: translateY(-4px)
+
+      .project-overlay
+        opacity: 1
+        transform: translateY(0)
 
 @media (max-width: 900px)
   .project-container
     max-width: 100%
-    .project-unit
-      width: 100%
-      height: 40vw
+
+    .project-card
+      max-width: calc(50% - 14px)
 
   .section
     padding: 24px 16px 40px
+
+@media (max-width: 600px)
+  .project-container
+    gap: 20px
+
+    .project-card
+      flex-basis: 100%
+      max-width: 100%

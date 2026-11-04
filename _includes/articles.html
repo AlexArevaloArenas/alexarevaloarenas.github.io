@@ -1,0 +1,22 @@
+<section class="articles" aria-labelledby="articles-title">
+  <div class="articles-heading">
+    <p class="articles-eyebrow">Writing</p>
+    <h2 id="articles-title">Articles</h2>
+  </div>
+
+  <div class="articles-list">
+    {% assign articles = site.posts | where: "category", "article" %}
+    {% for article in articles %}
+      <article class="article-card">
+        <div class="article-card-content">
+          <p class="article-date">{{ article.date | date: "%B %Y" }}</p>
+          <h3><a href="{{ article.url | relative_url }}">{{ article.title }}</a></h3>
+          <p>{{ article.excerpt | strip_html | strip_newlines | truncate: 220 }}</p>
+          <a class="article-link" href="{{ article.url | relative_url }}">
+            Read article <i class="fa fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>

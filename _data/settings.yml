@@ -4,7 +4,7 @@
 menu:
 - {name: 'Portfolio', url: ''}
 #- {name: 'Projects', url: 'projects'}
-#- {name: 'Blog',     url: 'blog'}
+#- {name: 'Articles', url: 'articles'}
 - {name: 'About',    url: 'about'}
 #- {name: 'Contact',  url: 'contact'}
 
