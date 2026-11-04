@@ -86,19 +86,19 @@ document.querySelectorAll('.filter-btn').forEach(button => {
 <style>
  .filter-btn {
   padding: 8px 18px;
-  background: rgba(255, 255, 255, 0);
+  background: transparent;
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
-  border: 1px solid rgba(255, 255, 255, 0);
+  border: 1px solid transparent;
   border-radius: 12px;
-  color: #333;
+  color: #c3c5d2;
   cursor: pointer;
   transition: 0.4s;
 }
 
 .filter-btn.active {
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid white;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
   transform: translateY(-3px); /* Lifts the button up */
   box-shadow: 0 10px 20px rgba(0,0,0,0.1);
 }
