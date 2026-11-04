@@ -78,10 +78,10 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
   overflow: hidden
 
   //background-color: DodgerBlue
-  //max-width: 750px
-
   margin: 0px auto 0px
   padding: 30px
+  width: 100%
+  box-sizing: border-box
 
   +clearfix
 
@@ -94,6 +94,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
     width: 400px
     height: 200px
     //max-height: 200px
+    max-width: 100%
 
 
     margin: 0px auto 0px
@@ -125,7 +126,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
 
 @media (max-width: 768px)
   .project-container
-    max-width: 80vw
+    max-width: 100%
     .project-unit
-      width: 80vw
+      width: 100%
       height: 40vw
