@@ -12,5 +12,9 @@
     {% for item in site.data.settings.menu %}
       <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a>
     {% endfor %}
+    <a class="resume-button" href="{{ '/assets/text/CVDesign.pdf' | relative_url }}" download>
+      <i class="fa fa-download" aria-hidden="true"></i>
+      <span>Resume</span>
+    </a>
   </nav>
 </header>

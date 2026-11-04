@@ -15,6 +15,26 @@ header
       color: $headlineColor
       &:hover
         color: $accent-color
+    .resume-button
+      display: inline-flex
+      align-items: center
+      gap: 8px
+      padding: 11px 18px
+      border: 2px solid $accent-color
+      border-radius: 999px
+      background: $accent-color
+      color: white
+      font:
+        size: 15px
+        weight: 700
+      box-shadow: 0 6px 14px rgba(84, 72, 189, 0.25)
+      transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease
+      &:hover
+        background: darken($accent-color, 8%)
+        border-color: darken($accent-color, 8%)
+        color: white
+        box-shadow: 0 8px 18px rgba(84, 72, 189, 0.35)
+        transform: translateY(-2px)
     .logo-mark
       display: flex
       align-items: center
@@ -82,3 +102,8 @@ header
         margin-right: 20px
         font:
           size: 16px
+      .resume-button
+        margin-top: 12px
+        padding: 8px 12px
+        font:
+          size: 14px
