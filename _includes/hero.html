@@ -2,11 +2,8 @@
   <div class="hero-content">
     <p class="hero-eyebrow">Hello, I'm</p>
     <h1 id="hero-title">{{ site.title }}</h1>
-    <p class="hero-position">Game Designer</p>
-    <p class="hero-intro">
-      Multidisciplinary Game and Sound Designer from Spain. I bridge complex
-      mechanics and narrative depth through system design, music, and photography.
-    </p>
+    <p class="hero-position" data-portfolio-role>{{ site.data.settings.portfolio_variations.general.role }}</p>
+    <p class="hero-intro" data-portfolio-about>{{ site.data.settings.portfolio_variations.general.about }}</p>
 
     <div class="hero-socials" aria-label="Social media links">
       {% for social in site.data.settings.social %}

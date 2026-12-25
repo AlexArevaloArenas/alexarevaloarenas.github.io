@@ -1,13 +1,21 @@
 {% assign current_project_slug = page.path | split: "/" | last | remove: ".md" %}
-{% assign selected_projects = site.data.settings.projects | where: "featured", true | sort: "featured_order" %}
+{% assign selected_slugs = site.data.settings.portfolio_variations.general.selected_projects %}
 {% assign recent_projects = site.data.settings.projects | sort: "year" | reverse %}
-{% assign projects_to_show = selected_projects | concat: recent_projects %}
+{% assign projects_to_show = "" | split: "," %}
 {% assign shown_projects = "" | split: "," %}
 {% assign shown_count = 0 %}
 {% assign projects_limit = site.data.settings.other_projects_count | default: 5 | plus: 0 %}
 
+{% for slug in selected_slugs %}
+  {% assign project = site.data.settings.projects | where: "url", slug | first %}
+  {% if project %}
+    {% assign projects_to_show = projects_to_show | push: project %}
+  {% endif %}
+{% endfor %}
+{% assign projects_to_show = projects_to_show | concat: recent_projects %}
+
 {% if projects_limit > 0 %}
-<section class="section other-projects" aria-labelledby="other-projects-title">
+<section class="section other-projects" aria-labelledby="other-projects-title" data-other-projects data-current-project="{{ current_project_slug }}" data-project-limit="{{ projects_limit }}">
   <div class="projects-heading">
     <p class="projects-eyebrow">Keep exploring</p>
     <h2 id="other-projects-title">Other Projects</h2>
@@ -15,10 +23,10 @@
 
   <div class="project-container">
     {% for project in projects_to_show %}
-      {% if project.url != current_project_slug and shown_count < projects_limit %}
+      {% if project.url != current_project_slug %}
         {% unless shown_projects contains project.url %}
           {% capture thumbnail_url %}/assets/img/projects/{{ project.url }}/thumbnail.jpg{% endcapture %}
-          <a class="project-card" href="{{ '/projects/' | append: project.url | relative_url }}">
+          <a class="project-card" data-project-slug="{{ project.url }}" data-project-year="{{ project.year }}" href="{{ '/projects/' | append: project.url | relative_url }}"{% if shown_count >= projects_limit %} hidden{% endif %}>
             <div class="project-unit" style="background-image: url('{{ thumbnail_url | relative_url }}')">
               <div class="project-overlay">
                 <strong>{{ project.name }} <i class="fa fa-arrow-right" aria-hidden="true"></i></strong>

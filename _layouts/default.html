@@ -53,5 +53,7 @@
       {% include footer.html %}
     </div>
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script id="portfolio-variations-data" type="application/json" data-baseurl="{{ site.baseurl }}">{{ site.data.settings.portfolio_variations | jsonify }}</script>
+    <script src="{{ '/assets/js/portfolio-variations.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
   </body>
 </html>

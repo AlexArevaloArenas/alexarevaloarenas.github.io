@@ -1,60 +1,24 @@
+{% assign default_project_slugs = site.data.settings.portfolio_variations.general.selected_projects %}
+{% assign projects = site.data.settings.projects %}
+
 <section class="featured-projects" aria-labelledby="featured-projects-title">
   <div class="featured-heading">
     <p class="featured-eyebrow">Selected work</p>
     <h2 id="featured-projects-title">Featured projects</h2>
   </div>
 
-  <article class="featured-project">
-    <a class="featured-project-media" href="{{ '/projects/k-boom' | relative_url }}">
-      <img src="{{ '/assets/img/projects/k-boom/thumbnail.jpg' | relative_url }}" alt="K-boom">
-    </a>
-    <div class="featured-project-content">
-      <a href="{{ '/projects/k-boom' | relative_url }}"><h3>K-boom</h3></a>
-      <p class="featured-project-meta">Puzzle game &middot; Team project</p>
-      <p class="featured-project-description">
-        A puzzle game where a chameleon must escape different levels using its
-        bombs. The game focuses on creative level design and playful problem solving.
-      </p>
-      <p class="featured-project-role"><strong>My role:</strong> Level Designer</p>
-      <a class="featured-project-link" href="{{ '/projects/k-boom' | relative_url }}">
-        View project <i class="fa fa-arrow-right" aria-hidden="true"></i>
-      </a>
-    </div>
-  </article>
+  <div class="featured-project-list" data-featured-project-list>
+    {% for slug in default_project_slugs %}
+      {% assign project = projects | where: "url", slug | first %}
+      {% if project %}
+        {% include featured-project-card.html project=project %}
+      {% endif %}
+    {% endfor %}
 
-  <article class="featured-project">
-    <a class="featured-project-media" href="{{ '/projects/goblinmancer' | relative_url }}">
-      <img src="{{ '/assets/img/projects/goblinmancer/thumbnail.jpg' | relative_url }}" alt="Goblinmancer">
-    </a>
-    <div class="featured-project-content">
-      <a href="{{ '/projects/goblinmancer' | relative_url }}"><h3>Goblinmancer</h3></a>
-      <p class="featured-project-meta">Tower defense game &middot; Jamsepticeye 2025</p>
-      <p class="featured-project-description">
-        A tower defense game built around the idea that death is a new opportunity,
-        combining strategic unit design, pacing, music, and sound effects.
-      </p>
-      <p class="featured-project-role"><strong>My role:</strong> Lead Game Designer &amp; Audio Designer</p>
-      <a class="featured-project-link" href="{{ '/projects/goblinmancer' | relative_url }}">
-        View project <i class="fa fa-arrow-right" aria-hidden="true"></i>
-      </a>
-    </div>
-  </article>
-
-  <article class="featured-project">
-    <a class="featured-project-media" href="{{ '/projects/nuevas-vistas' | relative_url }}">
-      <img src="{{ '/assets/img/projects/nuevas-vistas/thumbnail.jpg' | relative_url }}" alt="Nuevas Vistas">
-    </a>
-    <div class="featured-project-content">
-      <a href="{{ '/projects/nuevas-vistas' | relative_url }}"><h3>Nuevas Vistas</h3></a>
-      <p class="featured-project-meta">Interactive photo visual novel &middot; Solo project</p>
-      <p class="featured-project-description">
-        A narrative game adapted from an original short story, using photography
-        and original music to explore artistic ambition and small-town limitations.
-      </p>
-      <p class="featured-project-role"><strong>My role:</strong> Solo Developer</p>
-      <a class="featured-project-link" href="{{ '/projects/nuevas-vistas' | relative_url }}">
-        View project <i class="fa fa-arrow-right" aria-hidden="true"></i>
-      </a>
-    </div>
-  </article>
+    {% for project in projects %}
+      {% unless default_project_slugs contains project.url %}
+        {% include featured-project-card.html project=project hidden=true %}
+      {% endunless %}
+    {% endfor %}
+  </div>
 </section>

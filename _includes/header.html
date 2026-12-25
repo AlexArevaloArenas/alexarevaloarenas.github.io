@@ -4,7 +4,7 @@
       <span class="logo-mark" aria-hidden="true">AA</span>
       <span class="logo-copy">
         <span class="logo-name">{{ site.title }}</span>
-        <span class="logo-subtitle">Game Designer</span>
+        <span class="logo-subtitle" data-portfolio-role>{{ site.data.settings.portfolio_variations.general.role }}</span>
       </span>
     </a>
   </div>
@@ -12,7 +12,7 @@
     {% for item in site.data.settings.menu %}
       <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a>
     {% endfor %}
-    <a class="resume-button" href="{{ '/assets/text/CVDesign.pdf' | relative_url }}" download>
+    <a class="resume-button" data-portfolio-resume href="{{ site.data.settings.portfolio_variations.general.resume | relative_url }}" download>
       <i class="fa fa-download" aria-hidden="true"></i>
       <span>Resume</span>
     </a>

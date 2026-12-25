@@ -46,19 +46,59 @@ colors:
 other_projects_count: 5
 
 projects:
-- {name: 'Crossmath Prototype',   url: 'crossmath-prototype', tags: 'Game', role: 'Solo', year: '2026'}
-- {name: 'Nuevas Vistas',   url: 'nuevas-vistas', tags: 'Game', role: 'Solo', year: '2026', featured: true, featured_order: 3}
-- {name: 'K-boom',   url: 'k-boom', tags: 'Game', role: 'Level Designer & Composer', year: '2025', featured: true, featured_order: 1}
+- {name: 'Crossmath Prototype', url: 'crossmath-prototype', tags: 'Game', role: 'Solo', year: '2026', summary: 'A Unity puzzle prototype with custom editor tools and data-driven architecture for efficient level creation.', featured_meta: 'Puzzle game - Solo project', featured_role: 'Solo Developer'}
+- {name: 'Nuevas Vistas', url: 'nuevas-vistas', tags: 'Game', role: 'Solo', year: '2026', summary: 'An interactive photo visual novel adapted from an original short story, with original music and photography.', featured_meta: 'Interactive photo visual novel - Solo project', featured_role: 'Solo Developer'}
+- {name: 'K-boom', url: 'k-boom', tags: 'Game', role: 'Level Designer & Composer', year: '2025', summary: 'A puzzle game where a chameleon escapes each level using its bombs, with a focus on creative level design.', featured_meta: 'Puzzle game - Team project', featured_role: 'Level Designer'}
 - {name: 'Theatrical Influence in Pathologic',   url: 'article', tags: 'Research', role: 'Solo', year: '2025'}
-- {name: 'Goblinmancer',   url: 'goblinmancer', tags: 'Game', role: 'Lead Game Designer & Audio Designer', year: '2025', featured: true, featured_order: 2}
+- {name: 'Goblinmancer', url: 'goblinmancer', tags: 'Game', role: 'Lead Game Designer & Audio Designer', year: '2025', summary: 'A Unity tower-defense game built around the idea that death creates new strategic opportunities.', featured_meta: 'Tower defense game - Jamsepticeye 2025'}
 - {name: 'Audio Reel',   url: 'audio', tags: 'Audio', role: 'Solo', year: '2025'}
 - {name: 'Narrative Anthology',   url: 'narrative', tags: 'Narrative', role: 'Solo', year: '2024'}
 - {name: 'Refugio 101',   url: 'refugio101', tags: 'Audio', role: 'Co.host', year: '2025'}
 - {name: 'Growing Fear',   url: 'growing-fear',tags: 'Game', role: 'Game Designer & Composer', year: '2023'}
-- {name: 'Splintered Heaven', url: 'splintered-heaven',tags: 'Game', role: 'Solo', year: '2025'}
-- {name: 'Prop Trip',  url: 'prop-trip',tags: 'Game', role: 'Game Designer & Composer', year: '2024'}
+- {name: 'Splintered Heaven', url: 'splintered-heaven', tags: 'Game', role: 'Solo', year: '2025'}
+- {name: 'Prop Trip', url: 'prop-trip', tags: 'Game', role: 'Game Designer & Composer', year: '2024', summary: 'A Unity shooter-platformer with a dynamic music system that adapts to gameplay state.'}
 - {name: 'Mini Mobile Adventure',  url: 'mini-mobile-adventure',tags: 'Game', role: 'Solo', year: '2023'}
-- {name: 'BFF!',   url: 'bff', tags: 'Game', role: 'Game Designer & Composer', year: '2023'}
+- {name: 'BFF!', url: 'bff', tags: 'Game', role: 'Game Designer & Composer', year: '2023', summary: 'A cooperative game where fallen characters become resources teammates can use to reach new areas.'}
+
+# Add a variation here and share it with ?portfolio=<key>. (Example: /?portfolio=designer)
+# selected_projects must use project slugs from the list above.
+portfolio_variations:
+  general:
+    role: Game Designer
+    resume: /assets/text/CVDesign.pdf
+    about: >-
+      Multidisciplinary Game and Sound Designer from Spain. My work focuses on
+      bridging the gap between complex mechanics and narrative depth, leveraging
+      a toolkit that spans from system design to music and photography.
+    selected_projects:
+      - k-boom
+      - goblinmancer
+      - nuevas-vistas
+  designer:
+    role: Game Designer
+    resume: /assets/text/CVDesign.pdf
+    about: >-
+      Game designer from Spain focused on mechanics, level design, and
+      player-centered experiences. I turn creative concepts into clear,
+      engaging gameplay through systems thinking and iteration.
+    selected_projects:
+      - k-boom
+      - crossmath-prototype
+      - goblinmancer
+      - prop-trip
+      - bff
+  unity-developer:
+    role: Unity Developer
+    resume: /assets/text/CVDesign.pdf
+    about: >-
+      Unity developer with hands-on experience building data-driven gameplay
+      tools, custom editor workflows, and responsive audio systems. I combine
+      implementation with game-design thinking from prototype through playtesting.
+    selected_projects:
+      - crossmath-prototype
+      - goblinmancer
+      - prop-trip
+      - bff
 
 #-------------------------------
 # Contact Section

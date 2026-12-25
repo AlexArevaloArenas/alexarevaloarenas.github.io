@@ -1,0 +1,22 @@
+<article class="featured-project" data-project-slug="{{ include.project.url }}"{% if include.hidden %} hidden{% endif %}>
+  <a class="featured-project-media" href="{{ '/projects/' | append: include.project.url | relative_url }}">
+    <img src="{{ '/assets/img/projects/' | append: include.project.url | append: '/thumbnail.jpg' | relative_url }}" alt="{{ include.project.name | escape }}">
+  </a>
+  <div class="featured-project-content">
+    <a href="{{ '/projects/' | append: include.project.url | relative_url }}"><h3>{{ include.project.name | escape }}</h3></a>
+    <p class="featured-project-meta">
+      {% if include.project.featured_meta %}
+        {{ include.project.featured_meta | escape }}
+      {% else %}
+        {{ include.project.tags | split: "," | first | capitalize | escape }} project - {{ include.project.year }}
+      {% endif %}
+    </p>
+    {% if include.project.summary %}
+      <p class="featured-project-description">{{ include.project.summary | escape }}</p>
+    {% endif %}
+    <p class="featured-project-role"><strong>My role:</strong> {{ include.project.featured_role | default: include.project.role | escape }}</p>
+    <a class="featured-project-link" href="{{ '/projects/' | append: include.project.url | relative_url }}">
+      View project <i class="fa fa-arrow-right" aria-hidden="true"></i>
+    </a>
+  </div>
+</article>

@@ -4,8 +4,8 @@
   </div>
   
   <div class="about-content-side">
-    <div class="bio-text">
-      {{ include.bio }}
+    <div class="bio-text" data-portfolio-about>
+      {{ include.bio | default: site.data.settings.portfolio_variations.general.about }}
     </div>
     
     <div class="contact-row">

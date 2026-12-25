@@ -103,6 +103,9 @@ $tag-colors: ('game': var(--color-tag-game), 'audio': var(--color-tag-audio), 'r
     box-shadow: 0 10px 24px rgba(var(--color-shadow-rgb), 0.16)
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease
 
+    &[hidden]
+      display: none
+
     .project-unit
       width: 100%
       height: auto
