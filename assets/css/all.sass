@@ -1,20 +1,34 @@
 ---
 ---
 
-//------------------------------------------------
-// Set some colors as sass variables
-
-//OLD ONES
-$accent-color: #8174e8
-$accent: #a59cf2
-$accent-light: adjust-hue(saturate(lighten($accent, 11%), 12.6%), 14%)
-$selectionColor: lighten($accent, 30%)
-
-$textColor: #c3c5d2
-$headlineColor: #f5f5f7
-$bgcolor: #1d1e2a
-$documentBackgroundColor: #11121a
-
 @import '1-tools/-tools-dir'
 @import '2-base/-base-dir'
 @import '3-sections/-sections-dir'
+
+:root
+  --color-accent: {{ site.data.settings.colors.accent }}
+  --color-accent-light: {{ site.data.settings.colors.accent_light }}
+  --color-accent-hover: {{ site.data.settings.colors.accent_hover }}
+  --color-accent-pressed: {{ site.data.settings.colors.accent_pressed }}
+  --color-selection: {{ site.data.settings.colors.selection }}
+  --color-text: {{ site.data.settings.colors.text }}
+  --color-text-muted: {{ site.data.settings.colors.text_muted }}
+  --color-heading: {{ site.data.settings.colors.heading }}
+  --color-on-accent: {{ site.data.settings.colors.on_accent }}
+  --color-page-background: {{ site.data.settings.colors.page_background }}
+  --color-section-background: {{ site.data.settings.colors.section_background }}
+  --color-surface: {{ site.data.settings.colors.surface }}
+  --color-surface-border: {{ site.data.settings.colors.surface_border }}
+  --color-surface-active: {{ site.data.settings.colors.surface_active }}
+  --color-surface-active-border: {{ site.data.settings.colors.surface_active_border }}
+  --color-border: {{ site.data.settings.colors.border }}
+  --color-strong-border: {{ site.data.settings.colors.strong_border }}
+  --color-accent-border: {{ site.data.settings.colors.accent_border }}
+  --color-overlay: {{ site.data.settings.colors.overlay }}
+  --color-shadow-rgb: {{ site.data.settings.colors.shadow_rgb }}
+  --color-accent-shadow: {{ site.data.settings.colors.accent_shadow }}
+  --color-accent-shadow-hover: {{ site.data.settings.colors.accent_shadow_hover }}
+  --color-tag-game: {{ site.data.settings.colors.tag_game }}
+  --color-tag-audio: {{ site.data.settings.colors.tag_audio }}
+  --color-tag-research: {{ site.data.settings.colors.tag_research }}
+  --color-tag-narrative: {{ site.data.settings.colors.tag_narrative }}

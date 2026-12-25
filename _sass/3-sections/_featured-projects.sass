@@ -6,7 +6,7 @@
   align-items: center
   gap: 48px
   padding: 28px 0
-  border-top: 1px solid rgba(255, 255, 255, 0.16)
+  border-top: 1px solid var(--color-border)
 
 .featured-project-media
   flex: 0 0 46%
@@ -17,7 +17,7 @@
     aspect-ratio: 16 / 9
     object-fit: cover
     border-radius: 16px
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14)
+    box-shadow: 0 12px 28px rgba(var(--color-shadow-rgb), 0.14)
 
 .featured-project-content
   flex: 1
@@ -25,34 +25,34 @@
   h3
     padding: 0
     margin: 0 0 8px
-    color: $headlineColor
+    color: var(--color-heading)
     font-size: 30px
     text-align: left
 
 .featured-project-meta
   margin: 0 0 18px
-  color: $accent-color
+  color: var(--color-accent)
   font-size: 14px
   font-weight: 700
 
 .featured-project-description
   margin-bottom: 18px
-  color: $textColor
+  color: var(--color-text)
   font-size: 17px
   line-height: 1.6
 
 .featured-project-role
   margin-bottom: 20px
-  color: $headlineColor
+  color: var(--color-heading)
   font-size: 15px
 
 .featured-project-link
-  color: $accent-color
+  color: var(--color-accent)
   font-size: 15px
   font-weight: 700
 
   &:hover
-    color: lighten($accent-color, 15%)
+    color: var(--color-accent-hover)
 
   i
     margin-left: 6px

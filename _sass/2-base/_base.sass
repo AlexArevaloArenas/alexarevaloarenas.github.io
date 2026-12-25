@@ -3,7 +3,7 @@
 
 .gigantic, .huge, .large, .bigger, .big,
 h1, h2, h3, h4, h5, h6
-  color: $headlineColor
+  color: var(--color-heading)
   font-weight: bold
 
 .gigantic
@@ -44,7 +44,7 @@ strong
   font-weight: bold
 
 hr
-  border: solid rgba(255, 255, 255, 0.18)
+  border: solid var(--color-strong-border)
   border-width: 1px 0 0
   clear: both
   margin: 10px 0 30px
@@ -55,12 +55,12 @@ hr
 /* Links
   ------------------------------------	*/
 a
-  color: $accent
+  color: var(--color-accent-light)
   text-decoration: none
   outline: 0
 
 a:hover, a:focus
-  color: lighten($accent, 20%)
+  color: var(--color-accent-hover)
 
 
 
@@ -68,10 +68,10 @@ a:hover, a:focus
   ------------------------------------	*/
 
 ::selection
-  background: $selectionColor
+  background: var(--color-selection)
 
 ::-moz-selection
-  background: $selectionColor
+  background: var(--color-selection)
 
 img::selection
   background: transparent
@@ -80,18 +80,18 @@ img::-moz-selection
   background: transparent
 
 body
-  -webkit-tap-highlight-color: $selectionColor
+  -webkit-tap-highlight-color: var(--color-selection)
 
 
 
 /* Basic Styles
   ------------------------------------	*/
 body
-  background: $documentBackgroundColor
+  background: var(--color-page-background)
   font-size: 14px
   line-height: 1.6
   font-family: 'Open Sans', sans-serif
-  color: $textColor
+  color: var(--color-text)
   -webkit-font-smoothing: antialiased
   -webkit-text-size-adjust: 100%
 
@@ -100,7 +100,7 @@ svg
 
 h3
   @extend %small-bold
-  color: $accent-light
+  color: var(--color-accent-light)
   text-align: center
   padding: 100px 0 30px
 
@@ -114,8 +114,8 @@ fieldset
     padding: 50px 0 50px
 
 section:nth-child(odd)
-  background: $bgcolor
+  background: var(--color-section-background)
   padding-bottom: 100px
 
   h3
-    color: darken($accent-light, 10%)
+    color: var(--color-accent)

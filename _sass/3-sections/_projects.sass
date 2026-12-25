@@ -12,12 +12,12 @@
   //max-height: 30px
   font-size: 20px
   //color: rgba(53, 53, 53, 1)
-  color: $headlineColor
+  color: var(--color-heading)
   //font-family: "Helvetica"
   font-weight: bold
   
 // 1. Define your brand colors for tags
-$tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,  'narrative': #E94E77   )
+$tag-colors: ('game': var(--color-tag-game), 'audio': var(--color-tag-audio), 'research': var(--color-tag-research), 'narrative': var(--color-tag-narrative))
 
 .project-info
   display: flex
@@ -29,7 +29,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
     font-weight: 800
     text-transform: uppercase
     letter-spacing: 1.5px // This creates the "pro" look
-    color: #888
+    color: var(--color-text-muted)
     margin-bottom: -10px
     display: flex
     align-items: center
@@ -38,13 +38,13 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
       content: ""
       flex: 1
       height: 1px
-      background: #0000007e
+      background: var(--color-overlay)
       margin-left: 10px
 
   .project-name
     font-size: 1.65rem
     font-weight: 700
-    color: $headlineColor
+    color: var(--color-heading)
 
 .tag-container
   display: flex
@@ -57,7 +57,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
     padding: 3px 10px
     border-radius: 20px
     font-weight: 600
-    color: white
+    color: var(--color-on-accent)
     text-transform: capitalize
     
     // 2. Loop through the map to generate classes automatically
@@ -85,12 +85,12 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
     flex-direction: column
     min-width: 280px
     max-width: calc(33.333% - 19px)
-    border: 1px solid rgba(255, 255, 255, 0.1)
+    border: 1px solid var(--color-surface-border)
     border-radius: 16px
-    background: rgba(255, 255, 255, 0.04)
+    background: var(--color-surface)
     position: relative
     overflow: hidden
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16)
+    box-shadow: 0 10px 24px rgba(var(--color-shadow-rgb), 0.16)
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease
 
     .project-unit
@@ -110,7 +110,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
         content: ""
         position: absolute
         inset: 0
-        background: linear-gradient(180deg, transparent 55%, rgba(17, 18, 26, 0.7))
+        background: linear-gradient(180deg, transparent 55%, var(--color-overlay))
 
       .project-overlay
         +position(absolute, null 0px 0px 0px)
@@ -125,7 +125,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
 
         strong
           display: block
-          color: white
+          color: var(--color-on-accent)
           line-height: 1.2
           font:
             size: 20px
@@ -137,7 +137,7 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
 
       .project-role
         margin-bottom: 8px
-        color: $accent
+        color: var(--color-accent-light)
         font-size: 11px
         letter-spacing: 1.2px
         line-height: 1.3
@@ -150,8 +150,8 @@ $tag-colors: ('game': #4A90E2,        'audio': #F5A623,     'research': #7B61FF,
         line-height: 1.25
 
     &:hover
-      border-color: rgba(129, 116, 232, 0.65)
-      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28)
+      border-color: var(--color-accent-border)
+      box-shadow: 0 14px 30px rgba(var(--color-shadow-rgb), 0.28)
       transform: translateY(-4px)
 
       .project-overlay

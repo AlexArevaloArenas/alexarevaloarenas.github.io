@@ -9,6 +9,38 @@ menu:
 #- {name: 'Contact',  url: 'contact'}
 
 #-------------------------------
+# UI Color Palette
+# Edit these values to change the colors used across the site.
+
+colors:
+  accent: '#8174e8'
+  accent_light: '#a59cf2'
+  accent_hover: '#c1bbf7'
+  accent_pressed: '#7669d6'
+  selection: '#e6e2ff'
+  text: '#c3c5d2'
+  text_muted: '#888888'
+  heading: '#f5f5f7'
+  on_accent: '#ffffff'
+  page_background: '#11121a'
+  section_background: '#1d1e2a'
+  surface: 'rgba(255, 255, 255, 0.04)'
+  surface_border: 'rgba(255, 255, 255, 0.1)'
+  surface_active: 'rgba(255, 255, 255, 0.1)'
+  surface_active_border: 'rgba(255, 255, 255, 0.2)'
+  border: 'rgba(255, 255, 255, 0.16)'
+  strong_border: 'rgba(255, 255, 255, 0.18)'
+  accent_border: 'rgba(129, 116, 232, 0.65)'
+  overlay: 'rgba(17, 18, 26, 0.7)'
+  shadow_rgb: '0, 0, 0'
+  accent_shadow: 'rgba(84, 72, 189, 0.25)'
+  accent_shadow_hover: 'rgba(84, 72, 189, 0.35)'
+  tag_game: '#4a90e2'
+  tag_audio: '#f5a623'
+  tag_research: '#7b61ff'
+  tag_narrative: '#e94e77'
+
+#-------------------------------
 # Projects Section
 
 projects:

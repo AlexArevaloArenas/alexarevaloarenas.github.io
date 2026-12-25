@@ -33,10 +33,7 @@
 
 <style>
 :root {
-  --about-accent: #000000;
-  --about-bg: #1d1e2a;
-  --text-light: #c3c5d2;
-  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --about-shadow: 0 4px 20px rgba(var(--color-shadow-rgb), 0.08);
 }
 
 .about-horizontal-card {
@@ -44,10 +41,10 @@
   flex-direction: row; /* Forces horizontal */
   align-items: center;
   justify-content: center; /* Centers the content within the card */
-  background: #212133;
+  background: var(--color-section-background);
   padding: 30px 50px;
   border-radius: 16px;
-  box-shadow: var(--shadow);
+  box-shadow: var(--about-shadow);
   margin: 2rem auto;
   width: 80%;
   gap: 30px; /* Spacious gap between photo and text */
@@ -62,7 +59,7 @@
   height: 280px;
   object-fit: cover;
   border-radius: 50%; /* Circular photo looks better in horizontal layouts */
-  border: 3px solid var(--about-accent);
+  border: 3px solid var(--color-accent);
 }
 
 .about-content-side {
@@ -73,7 +70,7 @@
 .bio-text {
   font-size: 1.15rem;
   line-height: 1.6;
-  color: var(--text-light);
+  color: var(--color-text);
   margin-bottom: 20px;
 }
 
@@ -87,7 +84,7 @@
   display: flex;
   align-items: center;
   text-decoration: none;
-  color: #f5f5f7;
+  color: var(--color-heading);
   font-size: 0.95rem;
   font-weight: 500;
   transition: opacity 0.2s;
@@ -95,7 +92,7 @@
 
 .contact-link i {
   margin-right: 8px;
-  color: var(--about-accent);
+  color: var(--color-accent);
 }
 
 .contact-link:hover {
