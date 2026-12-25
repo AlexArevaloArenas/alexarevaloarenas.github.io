@@ -6,13 +6,6 @@
   box-sizing: border-box
   position: relative
   display: block
-  h4
-    color: var(--color-heading)
-    line-height: 1.2
-    margin-bottom: 10px
-    font:
-      weight: 700
-      size: 24px
   img
     max-width: 100%
   a
@@ -26,6 +19,152 @@
   .loading
     text-align: center
 
+.project-load
+  width: 100%
+  max-width: 820px
+  margin: 0 auto
+  color: var(--color-text)
+  font-size: 17px
+  line-height: 1.75
+
+  > :first-child
+    margin-top: 0
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6
+    padding: 0
+    margin: 2em 0 0.65em
+    color: var(--color-heading)
+    line-height: 1.25
+    text-align: left
+    letter-spacing: -0.02em
+
+  h1
+    font-size: 2.5rem
+
+  h2
+    font-size: 2rem
+
+  h3
+    font-size: 1.65rem
+
+  h4
+    font-size: 1.35rem
+
+  h5
+    font-size: 1.15rem
+
+  h6
+    font-size: 1rem
+    text-transform: uppercase
+    letter-spacing: 0.06em
+
+  p
+    margin: 0 0 1.25em
+
+  strong
+    color: var(--color-heading)
+
+  ul,
+  ol
+    margin: 0 0 1.5em
+    padding-left: 1.6em
+
+  li
+    padding-left: 0.25em
+
+    & + li
+      margin-top: 0.45em
+
+    &::marker
+      color: var(--color-accent)
+
+  p a,
+  li a
+    color: var(--color-accent-light)
+    text-decoration: underline
+    text-decoration-color: var(--color-accent-border)
+    text-underline-offset: 0.18em
+
+    &:hover,
+    &:focus
+      color: var(--color-accent-hover)
+
+  blockquote
+    margin: 1.75em 0
+    padding: 1em 1.25em
+    border-left: 3px solid var(--color-accent)
+    border-radius: 0 10px 10px 0
+    background: var(--color-surface)
+
+    p:last-child
+      margin-bottom: 0
+
+  code
+    padding: 0.15em 0.4em
+    border-radius: 5px
+    background: var(--color-surface)
+    font-size: 0.9em
+
+  pre
+    overflow-x: auto
+    margin: 1.5em 0
+    padding: 1em 1.25em
+    border: 1px solid var(--color-surface-border)
+    border-radius: 12px
+    background: var(--color-surface)
+    line-height: 1.55
+
+    code
+      padding: 0
+      background: transparent
+
+  table
+    display: block
+    width: 100%
+    overflow-x: auto
+    margin: 1.5em 0
+    border-collapse: collapse
+
+  th,
+  td
+    padding: 0.65em 0.85em
+    border: 1px solid var(--color-surface-border)
+    text-align: left
+
+  th
+    color: var(--color-heading)
+    background: var(--color-surface)
+
+  hr
+    margin: 2.25em 0
+    border-color: var(--color-border)
+
+  .image-container
+    max-width: 100%
+    margin: 1.75em 0 2em
+    overflow: hidden
+    border-radius: 14px
+
+    .image
+      border-radius: inherit
+
 @media (max-width: 768px)
   .post-container
     padding: 24px 16px 40px
+
+  .project-load
+    font-size: 16px
+
+    h1
+      font-size: 2rem
+
+    h2
+      font-size: 1.7rem
+
+    h3
+      font-size: 1.45rem
