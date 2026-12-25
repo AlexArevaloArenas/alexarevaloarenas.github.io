@@ -12,6 +12,10 @@
     {% for item in site.data.settings.menu %}
       <a href="{{ site.github.url }}/{{ item.url }}">{{ item.name }}</a>
     {% endfor %}
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode">
+      <i class="fa fa-sun-o" aria-hidden="true"></i>
+      <span data-theme-label>Light mode</span>
+    </button>
     <a class="resume-button" data-portfolio-resume href="{{ site.data.settings.portfolio_variations.general.resume | relative_url }}" download>
       <i class="fa fa-download" aria-hidden="true"></i>
       <span>Resume</span>

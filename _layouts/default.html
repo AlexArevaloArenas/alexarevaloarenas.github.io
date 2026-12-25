@@ -4,6 +4,7 @@
 <!DOCTYPE html>
 <html class="">
   <head>
+    <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-SE24M8W1SV"></script>
@@ -18,7 +19,9 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap" rel="stylesheet">
+    {% assign body_font = site.data.settings.fonts.body | default: 'Gabarito' | replace: ' ', '+' %}
+    {% assign headings_font = site.data.settings.fonts.headings | default: 'Gabarito' | replace: ' ', '+' %}
+    <link href="https://fonts.googleapis.com/css2?family={{ body_font }}:wght@400..900{% if body_font != headings_font %}&amp;family={{ headings_font }}:wght@400..900{% endif %}&amp;display=swap" rel="stylesheet">
     <!-------------->
     <meta charset="UTF-8">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -35,7 +38,6 @@
     </title>
     <link rel="stylesheet" href="{{ site.github.url }}/assets/css/all.css">
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
     <!--[if lt IE 9]><script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
     <!-- Use Atom -->
     {% feed_meta %}

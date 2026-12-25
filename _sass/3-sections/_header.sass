@@ -67,6 +67,32 @@ header
       &:hover
         color: var(--color-accent)
 
+    .theme-toggle
+      display: inline-flex
+      align-items: center
+      justify-content: center
+      gap: 8px
+      padding: 9px 13px
+      border: 1px solid var(--color-border)
+      border-radius: 999px
+      background: var(--color-surface)
+      color: var(--color-text)
+      font: inherit
+      font-size: 14px
+      font-weight: 700
+      line-height: 1
+      cursor: pointer
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease
+
+      &:hover
+        border-color: var(--color-accent-border)
+        background: var(--color-surface-active)
+        color: var(--color-accent)
+
+      &:focus-visible
+        outline: 2px solid var(--color-accent)
+        outline-offset: 3px
+
     .resume-button
       display: inline-flex
       align-items: center

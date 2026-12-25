@@ -9,8 +9,8 @@ menu:
 #- {name: 'Contact',  url: 'contact'}
 
 #-------------------------------
-# UI Color Palette
-# Edit these values to change the colors used across the site.
+# UI Color Palettes
+# `colors` controls dark mode; `light_colors` below controls light mode.
 
 colors:
   accent: '#8174e8'
@@ -39,6 +39,44 @@ colors:
   tag_audio: '#f5a623'
   tag_research: '#7b61ff'
   tag_narrative: '#e94e77'
+
+# Edit this palette to customize the light theme.
+light_colors:
+  accent: '#6554d8'
+  accent_light: '#5948c2'
+  accent_hover: '#4939ad'
+  accent_pressed: '#5142c5'
+  selection: '#e6e2ff'
+  text: '#343642'
+  text_muted: '#656978'
+  heading: '#191a24'
+  on_accent: '#ffffff'
+  page_background: '#f7f7fb'
+  section_background: '#ffffff'
+  surface: 'rgba(27, 29, 45, 0.035)'
+  surface_border: 'rgba(27, 29, 45, 0.1)'
+  surface_active: 'rgba(27, 29, 45, 0.07)'
+  surface_active_border: 'rgba(27, 29, 45, 0.2)'
+  border: 'rgba(27, 29, 45, 0.16)'
+  strong_border: 'rgba(27, 29, 45, 0.23)'
+  accent_border: 'rgba(101, 84, 216, 0.55)'
+  overlay: 'rgba(17, 18, 26, 0.7)'
+  shadow_rgb: '27, 29, 45'
+  accent_shadow: 'rgba(84, 72, 189, 0.18)'
+  accent_shadow_hover: 'rgba(84, 72, 189, 0.28)'
+  tag_game: '#4a90e2'
+  tag_audio: '#f5a623'
+  tag_research: '#7b61ff'
+  tag_narrative: '#e94e77'
+
+#-------------------------------
+# Typography
+# Choose variable Google Fonts family names (for example Gabarito, Inter, Roboto,
+# Open Sans, Montserrat, or Poppins). Use the same family for a consistent look.
+
+fonts:
+  body: 'Montserrat'
+  headings: 'Montserrat'
 
 #-------------------------------
 # Projects Section

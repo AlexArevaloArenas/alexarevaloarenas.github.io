@@ -6,6 +6,9 @@
 @import '3-sections/-sections-dir'
 
 \:root
+  color-scheme: dark
+  --font-body: '{{ site.data.settings.fonts.body | default: "Gabarito" }}', sans-serif
+  --font-headings: '{{ site.data.settings.fonts.headings | default: "Gabarito" }}', sans-serif
   --color-accent: {{ site.data.settings.colors.accent }}
   --color-accent-light: {{ site.data.settings.colors.accent_light }}
   --color-accent-hover: {{ site.data.settings.colors.accent_hover }}
@@ -32,3 +35,32 @@
   --color-tag-audio: {{ site.data.settings.colors.tag_audio }}
   --color-tag-research: {{ site.data.settings.colors.tag_research }}
   --color-tag-narrative: {{ site.data.settings.colors.tag_narrative }}
+
+[data-theme="light"]
+  color-scheme: light
+  --color-accent: {{ site.data.settings.light_colors.accent }}
+  --color-accent-light: {{ site.data.settings.light_colors.accent_light }}
+  --color-accent-hover: {{ site.data.settings.light_colors.accent_hover }}
+  --color-accent-pressed: {{ site.data.settings.light_colors.accent_pressed }}
+  --color-selection: {{ site.data.settings.light_colors.selection }}
+  --color-text: {{ site.data.settings.light_colors.text }}
+  --color-text-muted: {{ site.data.settings.light_colors.text_muted }}
+  --color-heading: {{ site.data.settings.light_colors.heading }}
+  --color-on-accent: {{ site.data.settings.light_colors.on_accent }}
+  --color-page-background: {{ site.data.settings.light_colors.page_background }}
+  --color-section-background: {{ site.data.settings.light_colors.section_background }}
+  --color-surface: {{ site.data.settings.light_colors.surface }}
+  --color-surface-border: {{ site.data.settings.light_colors.surface_border }}
+  --color-surface-active: {{ site.data.settings.light_colors.surface_active }}
+  --color-surface-active-border: {{ site.data.settings.light_colors.surface_active_border }}
+  --color-border: {{ site.data.settings.light_colors.border }}
+  --color-strong-border: {{ site.data.settings.light_colors.strong_border }}
+  --color-accent-border: {{ site.data.settings.light_colors.accent_border }}
+  --color-overlay: {{ site.data.settings.light_colors.overlay }}
+  --color-shadow-rgb: {{ site.data.settings.light_colors.shadow_rgb }}
+  --color-accent-shadow: {{ site.data.settings.light_colors.accent_shadow }}
+  --color-accent-shadow-hover: {{ site.data.settings.light_colors.accent_shadow_hover }}
+  --color-tag-game: {{ site.data.settings.light_colors.tag_game }}
+  --color-tag-audio: {{ site.data.settings.light_colors.tag_audio }}
+  --color-tag-research: {{ site.data.settings.light_colors.tag_research }}
+  --color-tag-narrative: {{ site.data.settings.light_colors.tag_narrative }}
