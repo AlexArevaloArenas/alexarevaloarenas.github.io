@@ -1,0 +1,39 @@
+{% assign current_project_slug = page.path | split: "/" | last | remove: ".md" %}
+{% assign selected_projects = site.data.settings.projects | where: "featured", true | sort: "featured_order" %}
+{% assign recent_projects = site.data.settings.projects | sort: "year" | reverse %}
+{% assign projects_to_show = selected_projects | concat: recent_projects %}
+{% assign shown_projects = "" | split: "," %}
+{% assign shown_count = 0 %}
+{% assign projects_limit = site.data.settings.other_projects_count | default: 5 | plus: 0 %}
+
+{% if projects_limit > 0 %}
+<section class="section other-projects" aria-labelledby="other-projects-title">
+  <div class="projects-heading">
+    <p class="projects-eyebrow">Keep exploring</p>
+    <h2 id="other-projects-title">Other Projects</h2>
+  </div>
+
+  <div class="project-container">
+    {% for project in projects_to_show %}
+      {% if project.url != current_project_slug and shown_count < projects_limit %}
+        {% unless shown_projects contains project.url %}
+          {% capture thumbnail_url %}/assets/img/projects/{{ project.url }}/thumbnail.jpg{% endcapture %}
+          <a class="project-card" href="{{ '/projects/' | append: project.url | relative_url }}">
+            <div class="project-unit" style="background-image: url('{{ thumbnail_url | relative_url }}')">
+              <div class="project-overlay">
+                <strong>{{ project.name }} <i class="fa fa-arrow-right" aria-hidden="true"></i></strong>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-role">{{ project.role }} &bull; {{ project.year }}</div>
+              <div class="project-name">{{ project.name }}</div>
+            </div>
+          </a>
+          {% assign shown_projects = shown_projects | push: project.url %}
+          {% assign shown_count = shown_count | plus: 1 %}
+        {% endunless %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

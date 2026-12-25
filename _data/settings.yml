@@ -43,12 +43,14 @@ colors:
 #-------------------------------
 # Projects Section
 
+other_projects_count: 5
+
 projects:
 - {name: 'Crossmath Prototype',   url: 'crossmath-prototype', tags: 'Game', role: 'Solo', year: '2026'}
-- {name: 'Nuevas Vistas',   url: 'nuevas-vistas', tags: 'Game', role: 'Solo', year: '2026'}
-- {name: 'K-boom',   url: 'k-boom', tags: 'Game', role: 'Level Designer & Composer', year: '2025'}
+- {name: 'Nuevas Vistas',   url: 'nuevas-vistas', tags: 'Game', role: 'Solo', year: '2026', featured: true, featured_order: 3}
+- {name: 'K-boom',   url: 'k-boom', tags: 'Game', role: 'Level Designer & Composer', year: '2025', featured: true, featured_order: 1}
 - {name: 'Theatrical Influence in Pathologic',   url: 'article', tags: 'Research', role: 'Solo', year: '2025'}
-- {name: 'Goblinmancer',   url: 'goblinmancer', tags: 'Game', role: 'Lead Game Designer & Audio Designer', year: '2025'}
+- {name: 'Goblinmancer',   url: 'goblinmancer', tags: 'Game', role: 'Lead Game Designer & Audio Designer', year: '2025', featured: true, featured_order: 2}
 - {name: 'Audio Reel',   url: 'audio', tags: 'Audio', role: 'Solo', year: '2025'}
 - {name: 'Narrative Anthology',   url: 'narrative', tags: 'Narrative', role: 'Solo', year: '2024'}
 - {name: 'Refugio 101',   url: 'refugio101', tags: 'Audio', role: 'Co.host', year: '2025'}
